@@ -1,0 +1,154 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== VARIABLES ===== */
+:root {
+  --primary: #2563eb;
+  --dark: #0f172a;
+  --light: #f8fafc;
+  --gray: #64748b;
+  --card: #ffffff;
+  --radius: 16px;
+}
+
+/* ===== BODY ===== */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #e0e7ff, #f8fafc);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== CENTER CALCULATOR ===== */
+.calculator-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+/* ===== CALCULATOR CARD ===== */
+.calculator {
+  width: 100%;
+  max-width: 340px;
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+  padding: 1.2rem;
+}
+
+/* ===== DISPLAY ===== */
+.display {
+  margin-bottom: 1rem;
+}
+
+.calculator-screen {
+  width: 100%;
+  height: 70px;
+  border: none;
+  border-radius: 12px;
+  background: #f1f5f9;
+  text-align: right;
+  padding: 0 1rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+/* ===== BUTTON GRID ===== */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.7rem;
+}
+
+/* ===== BUTTON BASE ===== */
+.buttons button {
+  height: 60px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.3s ease;
+}
+
+/* ===== BUTTON STATES ===== */
+.buttons button:active {
+  transform: scale(0.96);
+}
+
+/* ===== TYPES ===== */
+button[data-value] {
+  background: #f8fafc;
+}
+
+button[data-action="operator"] {
+  background: var(--primary);
+  color: white;
+}
+
+button[data-action="equals"] {
+  background: #16a34a;
+  color: white;
+}
+
+button[data-action="clear"],
+button[data-action="delete"] {
+  background: #ef4444;
+  color: white;
+}
+
+button[data-action="percent"] {
+  background: #f59e0b;
+  color: white;
+}
+
+/* ===== SPAN BUTTON ===== */
+.span-two {
+  grid-column: span 2;
+}
+
+/* ===== HOVER ===== */
+.buttons button:hover {
+  background: #e5e7eb;
+}
+
+button[data-action="operator"]:hover {
+  background: #1d4ed8;
+}
+
+button[data-action="equals"]:hover {
+  background: #15803d;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.85rem;
+  color: var(--gray);
+}
+
+/* ===== SMALL DEVICES ===== */
+@media (max-width: 360px) {
+  .calculator {
+    max-width: 300px;
+  }
+
+  .calculator-screen {
+    font-size: 1.5rem;
+    height: 60px;
+  }
+
+  .buttons button {
+    height: 52px;
+    font-size: 1rem;
+  }
+}

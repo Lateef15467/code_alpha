@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator App</title>
+
+    <!-- Font (for professional UI later) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== Calculator Wrapper ===== -->
+    <main class="calculator-container">
+      <!-- ===== Calculator ===== -->
+      <section class="calculator">
+        <!-- Display -->
+        <div class="display">
+          <input
+            type="text"
+            class="calculator-screen"
+            value="0"
+            readonly
+            aria-label="Calculator Display"
+          />
+        </div>
+
+        <!-- Buttons -->
+        <div class="buttons">
+          <!-- Row 1 -->
+          <button data-action="clear">C</button>
+          <button data-action="delete">⌫</button>
+          <button data-action="percent">%</button>
+          <button data-action="operator">÷</button>
+
+          <!-- Row 2 -->
+          <button data-value="7">7</button>
+          <button data-value="8">8</button>
+          <button data-value="9">9</button>
+          <button data-action="operator">×</button>
+
+          <!-- Row 3 -->
+          <button data-value="4">4</button>
+          <button data-value="5">5</button>
+          <button data-value="6">6</button>
+          <button data-action="operator">−</button>
+
+          <!-- Row 4 -->
+          <button data-value="1">1</button>
+          <button data-value="2">2</button>
+          <button data-value="3">3</button>
+          <button data-action="operator">+</button>
+
+          <!-- Row 5 -->
+          <button data-value="0" class="span-two">0</button>
+          <button data-value=".">.</button>
+          <button data-action="equals">=</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+      <p>© 2026 Calculator App | CodeAlpha Internship</p>
+    </footer>
+  </body>
+  <script src="script.js"></script>
+</html>

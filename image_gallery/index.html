@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Image Gallery</title>
+
+    <!-- Google Font (optional, for professional look later) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ===== Header ===== -->
+    <header>
+      <h1>Modern Image Gallery</h1>
+      <p>A responsive and interactive image gallery</p>
+    </header>
+
+    <!-- ===== Filter Section (Bonus-ready) ===== -->
+    <nav>
+      <button data-filter="all">All</button>
+      <button data-filter="nature">Nature</button>
+      <button data-filter="technology">Technology</button>
+      <button data-filter="people">People</button>
+    </nav>
+
+    <!-- ===== Gallery Section ===== -->
+    <main>
+      <section class="gallery">
+        <figure class="gallery-item" data-category="nature">
+          <img src="images/img1.jpg" alt="Nature Image" />
+          <figcaption>Nature View</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="technology">
+          <img src="images/img2.jpg" alt="Technology Image" />
+          <figcaption>Technology</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="people">
+          <img src="images/img3.jpg" alt="People Image" />
+          <figcaption>People</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="nature">
+          <img src="images/img4.jpg" alt="Nature Image" />
+          <figcaption>Mountain</figcaption>
+        </figure>
+      </section>
+    </main>
+
+    <!-- ===== Lightbox Modal ===== -->
+    <section class="lightbox" aria-hidden="true">
+      <button class="close-btn" aria-label="Close">×</button>
+
+      <button class="prev-btn" aria-label="Previous Image">❮</button>
+
+      <img src="" alt="Preview Image" />
+
+      <button class="next-btn" aria-label="Next Image">❯</button>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+      <p>© 2026 Image Gallery Project | CodeAlpha Internship</p>
+    </footer>
+  </body>
+  <script src="script.js"></script>
+</html>
